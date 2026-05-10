@@ -1,0 +1,24 @@
+[project]
+name = "car-db"
+version = "0.1.0"
+description = "Local car-pricing database built from Bring a Trailer sales."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.2",
+    "pyyaml>=6.0",
+    "click>=8.1",
+    "python-dateutil>=2.9",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+car-db = "car_db.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/car_db"]

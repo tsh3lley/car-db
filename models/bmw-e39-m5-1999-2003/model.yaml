@@ -1,0 +1,9 @@
+id: bmw-e39-m5-1999-2003
+name: BMW E39 M5 (1999-2003)
+year_min: 1999
+year_max: 2003
+sources:
+  - source: bringatrailer
+    archive_url: https://bringatrailer.com/bmw/e39-m5/
+filters:
+  exclude_title_patterns: []
